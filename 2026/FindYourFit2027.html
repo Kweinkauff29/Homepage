@@ -496,6 +496,28 @@
       line-height: 1.25;
     }
 
+    /* Logo + name share one link to the sponsor's website */
+    .ccor-fyf .fyf-sponsor-link {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .ccor-fyf .fyf-sponsor-link:hover .fyf-sponsor-name {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .ccor-fyf .fyf-sponsor-logo {
+      width: 100%;
+      max-width: 220px;
+      height: 56px;
+      object-fit: contain;
+      object-position: left center;
+    }
+
     .ccor-fyf .fyf-tiers {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -946,14 +968,45 @@
         <h2 class="fyf-h2" id="fyf-affiliates-title">Affiliate Flyer Hub.</h2>
         <p class="fyf-lede">Our Affiliates show up for CCOR members all year. Our 2027 Year Sponsors are featured first.</p>
 
-        <!-- 5a. 2027 YEAR SPONSORS: text tiles only (no logos). Keep in tier order: Diamond, Platinum, Gold, Silver, Bronze. -->
+        <!-- 5a. 2027 YEAR SPONSORS: logo + name tiles, each linking to the sponsor's site. Keep in tier order: Diamond, Platinum, Gold, Silver, Bronze.
+             Keep in sync with the 2027 sponsor rows in 2026/2027yearsponsor.html (same logo URLs and links). -->
         <h3 class="fyf-h3">2027 Year Sponsors</h3>
         <ul class="fyf-sponsors">
-          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--diamond">Diamond</span><span class="fyf-sponsor-name">Law Office of Sam J. Saad III</span></li>
-          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--diamond">Diamond</span><span class="fyf-sponsor-name">State Insurance USA</span></li>
-          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--platinum">Platinum</span><span class="fyf-sponsor-name">Cottrell Title &amp; Escrow</span></li>
-          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--platinum">Platinum</span><span class="fyf-sponsor-name">Sunrise Insurance Group</span></li>
-          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--silver">Silver</span><span class="fyf-sponsor-name">Christopher Alan Homes</span></li>
+          <li class="fyf-sponsor">
+            <span class="fyf-badge fyf-badge--diamond">Diamond</span>
+            <a class="fyf-sponsor-link" href="https://www.saadlegal.com/" target="_blank" rel="noopener">
+              <img class="fyf-sponsor-logo" src="https://www.saadlegal.com/wp-content/uploads/sites/1404714/2025/06/SamJSaad-site-logo-new.png" alt="" loading="lazy">
+              <span class="fyf-sponsor-name">Law Office of Sam J. Saad III</span>
+            </a>
+          </li>
+          <li class="fyf-sponsor">
+            <span class="fyf-badge fyf-badge--diamond">Diamond</span>
+            <a class="fyf-sponsor-link" href="https://stateinsuranceusa.com/" target="_blank" rel="noopener">
+              <img class="fyf-sponsor-logo" src="https://stateinsuranceusa.com/wp-content/uploads/2023/01/logo-1.png" alt="" loading="lazy">
+              <span class="fyf-sponsor-name">State Insurance USA</span>
+            </a>
+          </li>
+          <li class="fyf-sponsor">
+            <span class="fyf-badge fyf-badge--platinum">Platinum</span>
+            <a class="fyf-sponsor-link" href="https://cottrelltitle.com/" target="_blank" rel="noopener">
+              <img class="fyf-sponsor-logo" src="https://cottrelltitle.com/wp-content/uploads/cottrell-title-logo.png" alt="" loading="lazy">
+              <span class="fyf-sponsor-name">Cottrell Title &amp; Escrow</span>
+            </a>
+          </li>
+          <li class="fyf-sponsor">
+            <span class="fyf-badge fyf-badge--platinum">Platinum</span>
+            <a class="fyf-sponsor-link" href="https://www.sunriseinsurancegroup.com/" target="_blank" rel="noopener">
+              <img class="fyf-sponsor-logo" src="https://www.coconutcoastrealtors.org/wp-content/uploads/2022/05/sunrise-insurance.jpeg" alt="" loading="lazy">
+              <span class="fyf-sponsor-name">Sunrise Insurance Group</span>
+            </a>
+          </li>
+          <li class="fyf-sponsor">
+            <span class="fyf-badge fyf-badge--silver">Silver</span>
+            <a class="fyf-sponsor-link" href="https://christopheralanhomes.com/" target="_blank" rel="noopener">
+              <img class="fyf-sponsor-logo" src="https://christopheralanhomes.com/wp-content/themes/bokka-theme/assets/build/images/header-logo.svg" alt="" loading="lazy">
+              <span class="fyf-sponsor-name">Christopher Alan Homes</span>
+            </a>
+          </li>
         </ul>
 
         <!-- 5b. TIER AVAILABILITY: update the "remaining" counts as sponsors sign. -->
