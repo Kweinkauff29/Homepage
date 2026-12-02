@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find Your Fit | Coconut Coast Organization of REALTORS®</title>
+  <meta name="description"
+    content="Find your fit at CCOR in 2027: committees, events, education, global, community, conventions, tech tools and the 2027 Committee Consent to Serve.">
+</head>
+
+<body style="margin:0">
+
+  <!--
+    FIND YOUR FIT 2027 · CCOR Connect & Get Involved hub
+    WordPress: paste everything from the <style> tag below through the closing
+    </div> of .ccor-fyf into a Custom HTML block. No scripts, no external files.
+    Every class is prefixed "fyf-" and every rule is scoped to .ccor-fyf so the
+    theme is not affected.
+  -->
+  <style>
+    .ccor-fyf {
+      --navy: #071E3B;
+      --teal: #00858C;
+      --teal-ink: #006A71;
+      --gold: #D8A32A;
+      --ivory: #FAF7ED;
+      --glass: #E8F3F0;
+      --line: #C7D9DA;
+      --white: #FFFFFF;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--navy);
+      background: var(--white);
+      text-align: left;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    .ccor-fyf *,
+    .ccor-fyf *::before,
+    .ccor-fyf *::after {
+      box-sizing: border-box;
+    }
+
+    /* Neutralise common theme styles inside the block */
+    .ccor-fyf h1,
+    .ccor-fyf h2,
+    .ccor-fyf h3,
+    .ccor-fyf p,
+    .ccor-fyf ul,
+    .ccor-fyf ol,
+    .ccor-fyf li,
+    .ccor-fyf figure {
+      margin: 0;
+      padding: 0;
+      font-family: inherit;
+      color: inherit;
+      letter-spacing: normal;
+      text-transform: none;
+      border: 0;
+      background: none;
+    }
+
+    .ccor-fyf ul,
+    .ccor-fyf ol {
+      list-style: none;
+    }
+
+    .ccor-fyf img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .ccor-fyf a {
+      color: #006A71;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .ccor-fyf a:hover {
+      color: var(--navy);
+    }
+
+    .ccor-fyf a:focus-visible,
+    .ccor-fyf button:focus-visible,
+    .ccor-fyf summary:focus-visible {
+      outline: 4px solid var(--gold);
+      outline-offset: 2px;
+      box-shadow: 0 0 0 2px var(--navy);
+    }
+
+    .ccor-fyf .fyf-wrap {
+      width: min(1140px, 100% - 40px);
+      margin-inline: auto;
+    }
+
+    .ccor-fyf .fyf-section {
+      padding: 56px 0;
+    }
+
+    .ccor-fyf .fyf-section--ivory {
+      background: var(--ivory);
+    }
+
+    .ccor-fyf .fyf-eyebrow {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--teal-ink);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .ccor-fyf .fyf-h2 {
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .ccor-fyf .fyf-lede {
+      max-width: 62ch;
+      font-size: 18px;
+      margin-bottom: 28px;
+    }
+
+    /* Buttons */
+    .ccor-fyf .fyf-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 12px 24px;
+      border: 2px solid transparent;
+      border-radius: 8px;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+      transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+    }
+
+    .ccor-fyf .fyf-btn--primary {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: var(--white);
+    }
+
+    .ccor-fyf .fyf-btn--primary:hover {
+      background: var(--teal-ink);
+      border-color: var(--teal-ink);
+      color: var(--white);
+    }
+
+    .ccor-fyf .fyf-btn--secondary {
+      background: transparent;
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    .ccor-fyf .fyf-btn--secondary:hover {
+      background: var(--navy);
+      color: var(--ivory);
+    }
+
+    /* 1. Hero */
+    .ccor-fyf .fyf-hero {
+      background: var(--glass);
+      border-bottom: 5px solid var(--teal);
+      padding: 56px 0 48px;
+    }
+
+    .ccor-fyf .fyf-h1 {
+      font-size: clamp(48px, 13vw, 104px);
+      font-weight: 900;
+      line-height: .95;
+      letter-spacing: -.02em;
+      margin-bottom: 18px;
+    }
+
+    .ccor-fyf .fyf-h1 span {
+      color: var(--teal);
+    }
+
+    .ccor-fyf .fyf-subtitle {
+      max-width: 40ch;
+      font-size: clamp(19px, 2.6vw, 24px);
+      line-height: 1.4;
+      margin-bottom: 28px;
+    }
+
+    .ccor-fyf .fyf-hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .ccor-fyf .fyf-cta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .ccor-fyf .fyf-note {
+      font-size: 14px;
+    }
+
+    /* 2. Consent to Serve callout */
+    .ccor-fyf .fyf-callout {
+      display: grid;
+      gap: 24px;
+      padding: 28px 24px;
+      background: var(--white);
+      border: 2px solid var(--teal);
+      border-left-width: 10px;
+      border-radius: 8px;
+    }
+
+    .ccor-fyf .fyf-checklist li {
+      position: relative;
+      padding-left: 30px;
+      font-size: 18px;
+    }
+
+    .ccor-fyf .fyf-checklist li + li {
+      margin-top: 10px;
+    }
+
+    .ccor-fyf .fyf-checklist li::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: .3em;
+      width: 9px;
+      height: 15px;
+      border: solid var(--teal);
+      border-width: 0 3px 3px 0;
+      transform: rotate(45deg);
+    }
+
+    /* 3. Eight ways tiles */
+    .ccor-fyf .fyf-tiles {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .ccor-fyf .fyf-tile {
+      background: var(--white);
+      border: 2px solid var(--teal);
+      border-radius: 8px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .ccor-fyf .fyf-tile[open] {
+      box-shadow: 0 8px 22px rgba(7, 30, 59, .12);
+    }
+
+    .ccor-fyf .fyf-tile > summary {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 4px 12px;
+      padding: 18px 18px 16px;
+      list-style: none;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    .ccor-fyf .fyf-tile > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .ccor-fyf .fyf-tile > summary:hover {
+      background: var(--glass);
+    }
+
+    .ccor-fyf .fyf-num {
+      grid-column: 1;
+      color: var(--teal-ink);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .12em;
+    }
+
+    .ccor-fyf .fyf-tile h3 {
+      grid-column: 1;
+      font-size: 21px;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .ccor-fyf .fyf-teaser {
+      grid-column: 1;
+      font-size: 15px;
+    }
+
+    .ccor-fyf .fyf-toggle {
+      grid-column: 2;
+      grid-row: 1 / span 3;
+      align-self: start;
+      position: relative;
+      width: 32px;
+      height: 32px;
+      border: 2px solid var(--teal);
+      border-radius: 50%;
+    }
+
+    .ccor-fyf .fyf-toggle::before,
+    .ccor-fyf .fyf-toggle::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 14px;
+      height: 2px;
+      background: var(--navy);
+      transform: translate(-50%, -50%);
+    }
+
+    .ccor-fyf .fyf-toggle::after {
+      transform: translate(-50%, -50%) rotate(90deg);
+    }
+
+    .ccor-fyf .fyf-tile[open] .fyf-toggle::after {
+      display: none;
+    }
+
+    .ccor-fyf .fyf-tile-body {
+      margin: 0 18px;
+      padding: 4px 0 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .ccor-fyf .fyf-list {
+      margin-top: 14px;
+    }
+
+    .ccor-fyf .fyf-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 15px;
+    }
+
+    .ccor-fyf .fyf-list li + li {
+      margin-top: 6px;
+    }
+
+    .ccor-fyf .fyf-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .6em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+
+    .ccor-fyf .fyf-sublabel {
+      margin-top: 14px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .ccor-fyf .fyf-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .ccor-fyf .fyf-chips li {
+      padding: 3px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--glass);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .ccor-fyf .fyf-links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .ccor-fyf .fyf-links a {
+      font-weight: 700;
+    }
+
+    /* 4. Coming up */
+    .ccor-fyf .fyf-dates {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .ccor-fyf .fyf-date {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 16px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .ccor-fyf .fyf-date time {
+      flex: 0 0 auto;
+      min-width: 76px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      background: var(--navy);
+      color: var(--ivory);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .ccor-fyf .fyf-date span {
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    /* 5. Affiliate flyer hub */
+    .ccor-fyf .fyf-h3 {
+      margin: 32px 0 14px;
+      font-size: 22px;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .ccor-fyf .fyf-sponsors {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .ccor-fyf .fyf-sponsor {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+      min-height: 112px;
+      padding: 18px;
+      background: var(--white);
+      border: 2px solid var(--teal);
+      border-radius: 8px;
+    }
+
+    .ccor-fyf .fyf-badge {
+      align-self: flex-start;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .ccor-fyf .fyf-badge--diamond {
+      background: var(--navy);
+      color: var(--ivory);
+    }
+
+    .ccor-fyf .fyf-badge--platinum {
+      background: var(--teal-ink);
+      color: var(--white);
+    }
+
+    .ccor-fyf .fyf-badge--gold {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .ccor-fyf .fyf-badge--silver,
+    .ccor-fyf .fyf-badge--bronze {
+      background: var(--line);
+      color: var(--navy);
+    }
+
+    .ccor-fyf .fyf-sponsor-name {
+      font-size: 19px;
+      font-weight: 900;
+      line-height: 1.25;
+    }
+
+    .ccor-fyf .fyf-tiers {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .ccor-fyf .fyf-tier {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 16px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 5px solid var(--teal);
+      border-radius: 8px;
+    }
+
+    .ccor-fyf .fyf-tier-price {
+      font-size: 26px;
+      font-weight: 900;
+      line-height: 1.1;
+    }
+
+    .ccor-fyf .fyf-tier-slots {
+      font-size: 14px;
+    }
+
+    .ccor-fyf .fyf-small {
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    .ccor-fyf .fyf-flyers {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+      gap: 16px;
+    }
+
+    .ccor-fyf .fyf-flyer {
+      margin: 0;
+    }
+
+    .ccor-fyf .fyf-flyer-link {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      overflow: hidden;
+      background: var(--white);
+      border: 2px solid var(--teal);
+      border-radius: 8px;
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .ccor-fyf .fyf-flyer-link:hover {
+      color: var(--navy);
+      box-shadow: 0 8px 22px rgba(7, 30, 59, .14);
+    }
+
+    .ccor-fyf .fyf-flyer-link img {
+      width: 100%;
+      aspect-ratio: 8.5 / 11;
+      object-fit: cover;
+      background: var(--glass);
+    }
+
+    .ccor-fyf .fyf-flyer-name {
+      padding: 12px 14px 2px;
+      font-size: 17px;
+      font-weight: 900;
+      line-height: 1.25;
+    }
+
+    .ccor-fyf .fyf-flyer-cta {
+      padding: 0 14px 14px;
+      color: var(--teal-ink);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .ccor-fyf .fyf-flyers-empty {
+      padding: 18px;
+      border: 2px dashed var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      font-size: 15px;
+    }
+
+    /* Hide the "coming soon" note automatically once a flyer card exists */
+    .ccor-fyf .fyf-flyer-hub:has(.fyf-flyer) .fyf-flyers-empty {
+      display: none;
+    }
+
+    /* 6. Footer CTA */
+    .ccor-fyf .fyf-footer {
+      padding: 56px 0;
+      background: var(--navy);
+      color: var(--ivory);
+      border-top: 5px solid var(--gold);
+    }
+
+    .ccor-fyf .fyf-footer .fyf-h2 {
+      color: var(--white);
+    }
+
+    .ccor-fyf .fyf-footer p {
+      max-width: 60ch;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    .ccor-fyf .fyf-footer .fyf-updated {
+      margin: 24px 0 0;
+      padding-top: 18px;
+      border-top: 1px solid rgba(250, 247, 237, .3);
+      font-size: 15px;
+    }
+
+    /* Wider screens */
+    @media (min-width: 600px) {
+      .ccor-fyf .fyf-tiles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .ccor-fyf .fyf-sponsors {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .ccor-fyf .fyf-hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        column-gap: 24px;
+      }
+
+      .ccor-fyf .fyf-callout {
+        padding: 32px;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .ccor-fyf .fyf-section,
+      .ccor-fyf .fyf-footer {
+        padding: 72px 0;
+      }
+
+      .ccor-fyf .fyf-hero {
+        padding: 80px 0 64px;
+      }
+
+      .ccor-fyf .fyf-tiles {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .ccor-fyf .fyf-sponsors {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .ccor-fyf .fyf-tiers {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+
+      .ccor-fyf .fyf-callout {
+        grid-template-columns: 1.6fr 1fr;
+        align-items: center;
+        padding: 36px 40px;
+      }
+
+      .ccor-fyf .fyf-dates {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ccor-fyf .fyf-btn {
+        transition: none;
+      }
+    }
+  </style>
+
+  <div class="ccor-fyf">
+
+    <!-- 1. HERO -->
+    <section class="fyf-hero" aria-labelledby="fyf-title">
+      <div class="fyf-wrap">
+        <p class="fyf-eyebrow">2026: Give Back, Grow Forward.</p>
+        <h1 class="fyf-h1" id="fyf-title">Find Your <span>Fit</span> in 2027.</h1>
+        <p class="fyf-subtitle">Evolving with you, our members, and the Southwest Florida market.</p>
+        <div class="fyf-hero-actions">
+          <div class="fyf-cta">
+            <a class="fyf-btn fyf-btn--primary"
+              href="https://bonitaspringsesterorealtorsfl.growthzoneapp.com/ap/Form/Fill/P7NVzFNp">2027 Committee Consent to Serve</a>
+            <p class="fyf-note">About one hour a month · Closes December 31, 2026 · Collaborate, Elevate, Educate.</p>
+          </div>
+          <a class="fyf-btn fyf-btn--secondary" href="https://coconutcoastrealtors.org/all-upcoming-events/">Upcoming Events</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CONSENT TO SERVE CALLOUT -->
+    <section class="fyf-section" aria-labelledby="fyf-consent-title">
+      <div class="fyf-wrap">
+        <div class="fyf-callout">
+          <div>
+            <p class="fyf-eyebrow">2027 Committee Consent to Serve</p>
+            <h2 class="fyf-h2" id="fyf-consent-title">Raise your hand for 2027.</h2>
+            <ul class="fyf-checklist">
+              <li>Pick a committee or workgroup that fits your interests and schedule.</li>
+              <li>Interested in Next Gen Leaders this spring? Mark it on the form.</li>
+              <li>Want to teach real estate courses? Check that box too.</li>
+            </ul>
+          </div>
+          <div class="fyf-cta">
+            <a class="fyf-btn fyf-btn--primary"
+              href="https://bonitaspringsesterorealtorsfl.growthzoneapp.com/ap/Form/Fill/P7NVzFNp">Fill Out the Consent to Serve</a>
+            <p class="fyf-note">About one hour a month · Closes December 31, 2026</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EIGHT WAYS TO CONNECT (native <details>/<summary>: keyboard and screen-reader friendly, no script) -->
+    <section class="fyf-section fyf-section--ivory" aria-labelledby="fyf-ways-title">
+      <div class="fyf-wrap">
+        <p class="fyf-eyebrow">Connect &amp; Get Involved</p>
+        <h2 class="fyf-h2" id="fyf-ways-title">Eight ways to connect.</h2>
+        <p class="fyf-lede">Pick one committee, one class, one event or one tech tool to try in the new year. Open any tile to see what's included.</p>
+
+        <div class="fyf-tiles">
+
+          <details class="fyf-tile">
+            <summary>
+              <span class="fyf-num">01</span>
+              <h3>Communication</h3>
+              <span class="fyf-teaser">Weekly news, videos, market reports and fraud alerts.</span>
+              <span class="fyf-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="fyf-tile-body">
+              <ul class="fyf-list">
+                <li>The Friday Blast</li>
+                <li>REALTOR® Review magazine</li>
+                <li>Tech Tip Tuesday and What to Know Wednesday videos</li>
+                <li>Monthly market reports</li>
+                <li>Protect Our Homes fraud alerts with the Lee County Clerk of Courts</li>
+                <li>News at coconutcoastrealtors.org</li>
+              </ul>
+              <div class="fyf-links">
+                <a href="https://coconutcoastrealtors.org/ber-shorts-library/">Watch the video library</a>
+              </div>
+            </div>
+          </details>
+
+          <details class="fyf-tile">
+            <summary>
+              <span class="fyf-num">02</span>
+              <h3>In-Person Events</h3>
+              <span class="fyf-teaser">Breakfasts, awards, fundraisers and socials.</span>
+              <span class="fyf-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="fyf-tile-body">
+              <ul class="fyf-list">
+                <li>Membership Breakfasts</li>
+                <li>Sales Excellence Awards</li>
+                <li>Golf Challenge</li>
+                <li>Casino Night</li>
+                <li>Sips &amp; Tips</li>
+                <li>Lunch &amp; Learns</li>
+                <li>CCOR After Hours</li>
+              </ul>
+              <div class="fyf-links">
+                <a href="https://coconutcoastrealtors.org/all-upcoming-events/">See upcoming events</a>
+              </div>
+            </div>
+          </details>
+
+          <details class="fyf-tile">
+            <summary>
+              <span class="fyf-num">03</span>
+              <h3>Committees &amp; Leadership</h3>
+              <span class="fyf-teaser">13 committees and workgroups, plus paths to leadership.</span>
+              <span class="fyf-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="fyf-tile-body">
+              <p class="fyf-sublabel">13 committees and workgroups</p>
+              <ul class="fyf-chips">
+                <li>Professional Development</li>
+                <li>Grievance</li>
+                <li>Events</li>
+                <li>Leadership Academy</li>
+                <li>REALTOR® Review</li>
+                <li>YPN</li>
+                <li>MLS</li>
+                <li>Professional Standards</li>
+                <li>Government Affairs/RPAC</li>
+                <li>Media</li>
+                <li>Global Diversity</li>
+                <li>Leadership Development</li>
+                <li>Advisory Council</li>
+              </ul>
+              <ul class="fyf-list">
+                <li>Leadership Academy</li>
+                <li>RPAC</li>
+                <li>CCOR Connector Ambassador Program</li>
+              </ul>
+              <div class="fyf-links">
+                <a href="https://bonitaspringsesterorealtorsfl.growthzoneapp.com/ap/Form/Fill/P7NVzFNp">2027 Committee Consent to Serve</a>
+                <a href="https://coconutcoastrealtors.org/leadership-academy/">Leadership Academy</a>
+                <a href="https://coconutcoastrealtors.org/rpac/">RPAC</a>
+              </div>
+            </div>
+          </details>
+
+          <details class="fyf-tile">
+            <summary>
+              <span class="fyf-num">04</span>
+              <h3>Global</h3>
+              <span class="fyf-teaser">Trade missions, international partners and global designations.</span>
+              <span class="fyf-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="fyf-tile-body">
+              <ul class="fyf-list">
+                <li>Global Diversity Workgroup</li>
+                <li>Trade missions: REALTOR® Quest (Toronto), A Place in the Sun (London and Birmingham), CIMI360 (Brazil)</li>
+                <li>Hosted delegations from Jamaica and Brazil</li>
+                <li>CIPS designation</li>
+                <li>MOUs with CIMI360 Brazil, the REALTORS® Association of Jamaica and Provia (Alicante, Spain)</li>
+                <li>Five consecutive years of NAR Global Achievement Awards</li>
+              </ul>
+              <div class="fyf-links">
+                <a href="https://coconutcoastrealtors.org/building-a-bridge-to-brazil-why-southwest-floridas-moment-is-now/">Read: Building a Bridge to Brazil</a>
+              </div>
+            </div>
+          </details>
+
+          <details class="fyf-tile">
+            <summary>
+              <span class="fyf-num">05</span>
+              <h3>Education</h3>
+              <span class="fyf-teaser">CE, designations, MLS training and BootCAMP™ 2027.</span>
+              <span class="fyf-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="fyf-tile-body">
+              <ul class="fyf-list">
+                <li>CE and core courses</li>
+                <li>Designations: SRES®, GRI, CIPS</li>
+                <li>Commercial and homestead classes</li>
+                <li>Weekly virtual MLS training</li>
+                <li>New Member Orientation</li>
+                <li>BootCAMP™ 2027, starting January 11</li>
+              </ul>
+              <div class="fyf-links">
+                <a href="https://coconutcoastrealtors.org/upcoming-education/">See upcoming education</a>
+              </div>
+            </div>
+          </details>
+
+          <details class="fyf-tile">
+            <summary>
+              <span class="fyf-num">06</span>
+              <h3>Community Engagement</h3>
+              <span class="fyf-teaser">Give back with the B.E.R. Home Foundation and local causes.</span>
+              <span class="fyf-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="fyf-tile-body">
+              <ul class="fyf-list">
+                <li>B.E.R. Home Foundation</li>
+                <li>Blood drives</li>
+                <li>4KIDS</li>
+                <li>Beach cleanups</li>
+                <li>Bonita Estero Rail Trail</li>
+                <li>Realtor.com+ Holiday Giving Competition, running all of December</li>
+              </ul>
+              <div class="fyf-links">
+                <a href="https://coconutcoastrealtors.org/home-foundation/">B.E.R. Home Foundation</a>
+              </div>
+            </div>
+          </details>
+
+          <details class="fyf-tile">
+            <summary>
+              <span class="fyf-num">07</span>
+              <h3>Conventions &amp; Expos</h3>
+              <span class="fyf-teaser">State and national REALTOR® conventions and advocacy trips.</span>
+              <span class="fyf-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="fyf-tile-body">
+              <ul class="fyf-list">
+                <li>Great American REALTOR® Days (Tallahassee)</li>
+                <li>NAR Legislative Meetings (Washington, D.C.)</li>
+                <li>Florida Realtors Convention &amp; Trade Expo</li>
+                <li>NAR NXT</li>
+              </ul>
+              <div class="fyf-links">
+                <a href="https://coconutcoastrealtors.org/rpac/">Advocacy and RPAC</a>
+              </div>
+            </div>
+          </details>
+
+          <details class="fyf-tile">
+            <summary>
+              <span class="fyf-num">08</span>
+              <h3>Tech Tools</h3>
+              <span class="fyf-teaser">Member tools, training and support.</span>
+              <span class="fyf-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="fyf-tile-body">
+              <ul class="fyf-list">
+                <li>Realtor.com+</li>
+                <li>OneHomeowner through Matrix</li>
+                <li>Coco, the member help system</li>
+                <li>RPR</li>
+                <li>CubiCasa</li>
+                <li>FOREWARN</li>
+                <li>Supra</li>
+                <li>Digital signatures</li>
+              </ul>
+              <div class="fyf-links">
+                <a href="https://coconutcoastrealtors.org/important-links-and-contacts/">Important links and contacts</a>
+              </div>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMING UP IN 2027 -->
+    <section class="fyf-section" aria-labelledby="fyf-upcoming-title">
+      <div class="fyf-wrap">
+        <p class="fyf-eyebrow">Mark your calendar</p>
+        <h2 class="fyf-h2" id="fyf-upcoming-title">Coming up in 2027.</h2>
+        <ul class="fyf-dates">
+          <li class="fyf-date"><time datetime="2027-01-11">Jan 11</time><span>BootCAMP™ 2027 begins</span></li>
+          <li class="fyf-date"><time datetime="2027-01-14">Jan 14</time><span>Passport 1: International Transaction</span></li>
+          <li class="fyf-date"><time datetime="2027-01-30">Jan 30</time><span>Sixth Annual PJ Poker Run 4KIDS</span></li>
+          <li class="fyf-date"><time datetime="2027-02-11">Feb 11</time><span>2027 Sales Excellence Awards</span></li>
+          <li class="fyf-date"><time datetime="2027-02-18">Feb 18</time><span>CCOR After Hours at Infinity at The Colony</span></li>
+        </ul>
+        <a class="fyf-btn fyf-btn--secondary" href="https://coconutcoastrealtors.org/all-upcoming-events/">See All Upcoming Events</a>
+      </div>
+    </section>
+
+    <!-- 5. AFFILIATE FLYER HUB -->
+    <section class="fyf-section fyf-section--ivory fyf-flyer-hub" aria-labelledby="fyf-affiliates-title">
+      <div class="fyf-wrap">
+        <p class="fyf-eyebrow">Thank you, Affiliate Partners</p>
+        <h2 class="fyf-h2" id="fyf-affiliates-title">Affiliate Flyer Hub.</h2>
+        <p class="fyf-lede">Our Affiliates show up for CCOR members all year. Our 2027 Year Sponsors are featured first.</p>
+
+        <!-- 5a. 2027 YEAR SPONSORS: text tiles only (no logos). Keep in tier order: Diamond, Platinum, Gold, Silver, Bronze. -->
+        <h3 class="fyf-h3">2027 Year Sponsors</h3>
+        <ul class="fyf-sponsors">
+          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--diamond">Diamond</span><span class="fyf-sponsor-name">Law Office of Sam J. Saad III</span></li>
+          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--diamond">Diamond</span><span class="fyf-sponsor-name">State Insurance USA</span></li>
+          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--platinum">Platinum</span><span class="fyf-sponsor-name">Cottrell Title &amp; Escrow</span></li>
+          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--platinum">Platinum</span><span class="fyf-sponsor-name">Sunrise Insurance Group</span></li>
+          <li class="fyf-sponsor"><span class="fyf-badge fyf-badge--silver">Silver</span><span class="fyf-sponsor-name">Christopher Alan Homes</span></li>
+        </ul>
+
+        <!-- 5b. TIER AVAILABILITY: update the "remaining" counts as sponsors sign. -->
+        <h3 class="fyf-h3">2027 Year Sponsor tiers</h3>
+        <ul class="fyf-tiers">
+          <li class="fyf-tier"><span class="fyf-badge fyf-badge--diamond">Diamond</span><span class="fyf-tier-price">$4,000</span><span class="fyf-tier-slots">5 slots · 3 remaining</span></li>
+          <li class="fyf-tier"><span class="fyf-badge fyf-badge--platinum">Platinum</span><span class="fyf-tier-price">$3,000</span><span class="fyf-tier-slots">4 slots · 2 remaining</span></li>
+          <li class="fyf-tier"><span class="fyf-badge fyf-badge--gold">Gold</span><span class="fyf-tier-price">$2,250</span><span class="fyf-tier-slots">6 slots · 6 remaining</span></li>
+          <li class="fyf-tier"><span class="fyf-badge fyf-badge--silver">Silver</span><span class="fyf-tier-price">$1,000</span><span class="fyf-tier-slots">Open</span></li>
+          <li class="fyf-tier"><span class="fyf-badge fyf-badge--bronze">Bronze</span><span class="fyf-tier-price">$750</span></li>
+        </ul>
+        <p class="fyf-small">Early Bird cutoff: January 31, 2027.</p>
+
+        <!-- 5c. PARTICIPATING AFFILIATES' FLYERS (repeatable cards) -->
+        <h3 class="fyf-h3">Participating Affiliates</h3>
+        <p class="fyf-flyers-empty">Participating Affiliate flyers will be posted here.</p>
+        <!--
+          HOW TO ADD AN AFFILIATE FLYER
+          1. Upload the flyer image to the WordPress Media Library and copy its URL.
+          2. Copy the <li> card below, paste it inside <ul class="fyf-flyers"> (one card per affiliate),
+             and replace the three ALL-CAPS values. Keep the alt text descriptive.
+          3. The "will be posted here" note above hides itself once the first card is added.
+             (Older browsers without :has() support: delete that <p> by hand.)
+
+          <li class="fyf-flyer">
+            <a class="fyf-flyer-link" href="FLYER-OR-AFFILIATE-WEBSITE-URL">
+              <img src="FLYER-IMAGE-URL" alt="AFFILIATE NAME flyer" width="850" height="1100" loading="lazy">
+              <span class="fyf-flyer-name">AFFILIATE NAME</span>
+              <span class="fyf-flyer-cta">View flyer</span>
+            </a>
+          </li>
+        -->
+        <ul class="fyf-flyers">
+          <!-- Affiliate flyer cards go here -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. FOOTER CTA -->
+    <section class="fyf-footer" aria-labelledby="fyf-footer-title">
+      <div class="fyf-wrap">
+        <h2 class="fyf-h2" id="fyf-footer-title">Find your fit for 2027.</h2>
+        <p>The 2027 Committee Consent to Serve closes December 31, 2026. About one hour a month.</p>
+        <a class="fyf-btn fyf-btn--primary"
+          href="https://bonitaspringsesterorealtorsfl.growthzoneapp.com/ap/Form/Fill/P7NVzFNp">2027 Committee Consent to Serve</a>
+        <p class="fyf-updated">This page is updated regularly as CCOR and the market evolve.</p>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+
+</html>
