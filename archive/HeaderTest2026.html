@@ -1,8 +1,11 @@
 <!-- === CCOR SEO, BRANDING & FAVICON INJECTION === -->
-<link rel="icon" type="image/png" href="https://coconutcoastrealtors.org/wp-content/uploads/2026/10/Untitled-design17.png" sizes="32x32">
-<link rel="icon" type="image/png" href="https://coconutcoastrealtors.org/wp-content/uploads/2026/10/Untitled-design17.png" sizes="192x192">
+<link rel="icon" type="image/png"
+  href="https://coconutcoastrealtors.org/wp-content/uploads/2026/10/Untitled-design17.png" sizes="32x32">
+<link rel="icon" type="image/png"
+  href="https://coconutcoastrealtors.org/wp-content/uploads/2026/10/Untitled-design17.png" sizes="192x192">
 <link rel="apple-touch-icon" href="https://coconutcoastrealtors.org/wp-content/uploads/2026/10/Untitled-design17.png">
-<meta name="msapplication-TileImage" content="https://coconutcoastrealtors.org/wp-content/uploads/2026/10/Untitled-design17.png">
+<meta name="msapplication-TileImage"
+  content="https://coconutcoastrealtors.org/wp-content/uploads/2026/10/Untitled-design17.png">
 
 <!-- Crawlable TradeAssociation & WebSite Schema Graph (Indexed by LLM & Search Crawlers without JS) -->
 <script id="ccor-schema-org" type="application/ld+json">
@@ -129,7 +132,7 @@
             }
           }
         }
-      } catch (e) {}
+      } catch (e) { }
 
       // 2. Favicon Override
       try {
@@ -149,7 +152,7 @@
         }
         let tile = document.querySelector('meta[name="msapplication-TileImage"]');
         if (tile) tile.setAttribute('content', FAVICON_URL);
-      } catch (e) {}
+      } catch (e) { }
 
       // 3. Hoist Page-Specific Meta Description & Canonical if present
       try {
@@ -181,7 +184,7 @@
           }
           headCanon.setAttribute('href', bodyCanon.getAttribute('href'));
         }
-      } catch (e) {}
+      } catch (e) { }
     }
 
     applyCcorSiteIdentity();
@@ -454,9 +457,17 @@
   }
 
   @keyframes waveSlideHeader {
-    0%   { transform: translateX(0)   translateY(var(--wy,0px)) rotate(var(--wr,0deg)) scaleX(1.6); }
-    50%  { transform: translateX(var(--wx,60px)) translateY(var(--wy2,0px)) rotate(var(--wr2,0deg)) scaleX(1.6); }
-    100% { transform: translateX(0)   translateY(var(--wy,0px)) rotate(var(--wr,0deg)) scaleX(1.6); }
+    0% {
+      transform: translateX(0) translateY(var(--wy, 0px)) rotate(var(--wr, 0deg)) scaleX(1.6);
+    }
+
+    50% {
+      transform: translateX(var(--wx, 60px)) translateY(var(--wy2, 0px)) rotate(var(--wr2, 0deg)) scaleX(1.6);
+    }
+
+    100% {
+      transform: translateX(0) translateY(var(--wy, 0px)) rotate(var(--wr, 0deg)) scaleX(1.6);
+    }
   }
 
   .ber-wave {
@@ -486,7 +497,7 @@
     will-change: transform;
     transform-origin: center bottom;
     animation: ribbonFlow 18s ease-in-out infinite alternate,
-               waveSlideHeader var(--dur, 12s) ease-in-out infinite;
+      waveSlideHeader var(--dur, 12s) ease-in-out infinite;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -1320,6 +1331,7 @@
       opacity: 0;
       transform: translateY(30px) scale(0.95);
     }
+
     to {
       opacity: 1;
       transform: translateY(0) scale(1);
@@ -1331,6 +1343,7 @@
       opacity: 1;
       transform: translateY(0) scale(1);
     }
+
     to {
       opacity: 0;
       transform: translateY(30px) scale(0.95);
@@ -1387,9 +1400,19 @@
   }
 
   @keyframes berEmojiPulse {
-    0%, 100% { transform: rotate(0deg); }
-    25% { transform: rotate(-5deg) scale(1.1); }
-    75% { transform: rotate(5deg) scale(1.1); }
+
+    0%,
+    100% {
+      transform: rotate(0deg);
+    }
+
+    25% {
+      transform: rotate(-5deg) scale(1.1);
+    }
+
+    75% {
+      transform: rotate(5deg) scale(1.1);
+    }
   }
 
   .ber-popup-events {
@@ -1504,7 +1527,7 @@
     border-radius: 50% !important;
     background: #fff !important;
     border: none !important;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.15) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15) !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -1559,11 +1582,14 @@
             <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5L4 8V6l8 5 8-5v2z" />
           </svg>
           &nbsp;Email: <a href="mailto:Support@coconutcoastrealtors.org">Support@coconutcoastrealtors.org</a>
-          <span id="ber-topbar-surf" style="opacity:0.85; display:inline-block;" title="Southwest Florida Marine Sync: Automatically scaling the digital background waves based on actual real-time wave observations, displaying sea surface temperature.">
+          <span id="ber-topbar-surf" style="opacity:0.85; display:inline-block;"
+            title="Southwest Florida Marine Sync: Automatically scaling the digital background waves based on actual real-time wave observations, displaying sea surface temperature.">
             &nbsp;&nbsp;|&nbsp;&nbsp;
-            Bonita Beach Water Temp: <span id="ber-surf-bonita" style="color:var(--ccor-gold); font-weight:700;">Loading...</span>
+            Bonita Beach Water Temp: <span id="ber-surf-bonita"
+              style="color:var(--ccor-gold); font-weight:700;">Loading...</span>
             &nbsp;&bull;&nbsp;
-            Ft Myers Beach Water Temp: <span id="ber-surf-fmb" style="color:var(--ccor-gold); font-weight:700;">Loading...</span>
+            Ft Myers Beach Water Temp: <span id="ber-surf-fmb"
+              style="color:var(--ccor-gold); font-weight:700;">Loading...</span>
           </span>
         </p>
       </div>
@@ -1575,8 +1601,8 @@
               d="M22 12.06C22 6.49 17.52 2 12 2S2 6.49 2 12.06c0 5.01 3.66 9.16 8.44 9.94v-7.03H7.9v-2.9h2.54V9.41c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.78 8.44-4.93 8.44-9.94z" />
           </svg>
         </a>
-        <a class="ber-social-btn" href="https://www.youtube.com/@BonitaEsteroRealtors" target="_blank" aria-label="YouTube"
-          rel="noopener">
+        <a class="ber-social-btn" href="https://www.youtube.com/@BonitaEsteroRealtors" target="_blank"
+          aria-label="YouTube" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path
               d="M23.5 6.2a3 3 0 00-2.1-2.1C19.6 3.5 12 3.5 12 3.5s-7.6 0-9.4.6A3 3 0 00.5 6.2 31.8 31.8 0 000 12c0 1.9.1 3.8.5 5.8a3 3 0 002.1 2.1c1.8.6 9.4.6 9.4.6s7.6 0 9.4-.6a3 3 0 002.1-2.1c.4-2 .5-3.9.5-5.8 0-1.9-.1-3.8-.5-5.8zM9.8 15.5v-7l6.5 3.5-6.5 3.5z" />
@@ -1669,7 +1695,7 @@
                 class="ber-caret" aria-hidden="true"></span></button>
             <ul id="menu-membership" class="ber-submenu" role="menu">
               <li><a href="https://coconutcoastrealtors.org/join-bser/">Join CCOR</a></li>
-              <li><a href="https://coconutcoastrealtors.growthzoneapp.com/ap/Form/Fill/rJD9lS4P">Join A
+              <li><a href="https://coconutcoastrealtors.org/2026-committees/">Join A
                   Committee</a></li>
               <li><a href="https://coconutcoastrealtors.org/logsrequest/">Letter of Good Standing Request</a></li>
               <li><a href="https://bonitaspringsesterorealtorsfl.growthzoneapp.com/realtorstore/">Store</a></li>
@@ -3027,16 +3053,16 @@
         clearTimeout(timeoutId);
 
         if (!response.ok) throw new Error('API status not OK');
-        
+
         const data = await response.json();
         const nowHour = new Date().getHours();
-        
+
         // Bonita Beach (first coordinate pair)
         const bonitaHourly = data[0]?.hourly?.wave_height || [];
         const bonitaHeightMeters = bonitaHourly[nowHour] || bonitaHourly[0] || 0.35;
         const bonitaHourlyTemp = data[0]?.hourly?.sea_surface_temperature || [];
         const bonitaTempC = bonitaHourlyTemp[nowHour] || bonitaHourlyTemp[0] || 25.0;
-        
+
         // Fort Myers Beach (second coordinate pair)
         const fmbHourly = data[1]?.hourly?.wave_height || [];
         const fmbHeightMeters = fmbHourly[nowHour] || fmbHourly[0] || 0.25;
@@ -3048,8 +3074,8 @@
         const fmbFt = parseFloat((fmbHeightMeters * 3.28084).toFixed(1));
 
         // Convert Celsius to Fahrenheit (°F = °C * 9/5 + 32)
-        const bonitaF = parseFloat((bonitaTempC * 9/5 + 32).toFixed(1));
-        const fmbF = parseFloat((fmbTempC * 9/5 + 32).toFixed(1));
+        const bonitaF = parseFloat((bonitaTempC * 9 / 5 + 32).toFixed(1));
+        const fmbF = parseFloat((fmbTempC * 9 / 5 + 32).toFixed(1));
 
         return { bonita: bonitaFt, fmb: fmbFt, bonitaTemp: bonitaF, fmbTemp: fmbF, source: 'live' };
       } catch (e) {
@@ -3077,10 +3103,10 @@
         const elBonita = document.getElementById('ber-surf-bonita');
         const elFmb = document.getElementById('ber-surf-fmb');
         const elContainer = document.getElementById('ber-topbar-surf');
-        
+
         if (elBonita) elBonita.textContent = `${bonitaTemp}°F`;
         if (elFmb) elFmb.textContent = `${fmbTemp}°F`;
-        
+
         if (elContainer) {
           if (source === 'fallback') {
             elContainer.title = "Southwest Florida Marine Sync (Local Fallback Mode): Running local astronomical tidal wave and sea temperature calculations.";
@@ -3106,7 +3132,7 @@
         // Calculate wave scaling multiplier based on average Gulf wave height (surf)
         const avgSurf = (bonita + fmb) / 2;
         const waveScaleMultiplier = Math.max(0.4, Math.min(2.4, avgSurf / 0.8));
-        
+
         console.log(`CCOR Waves: Surf synced dynamically. Bonita=${bonita}ft, FtMyers=${fmb}ft, BonitaTemp=${bonitaTemp}°F, FtMyersTemp=${fmbTemp}°F, Source=${source}. Scale Multiplier=${waveScaleMultiplier.toFixed(2)}x`);
 
         const WAVE_COUNT = isMobile() ? 2 : 4;
@@ -3117,27 +3143,27 @@
           wave.className = 'ber-wave';
 
           const r1 = 38 + Math.random() * 10;
-          wave.style.borderRadius = r1 + '% ' + (r1+3) + '% ' + (r1-2) + '% ' + (r1+2) + '%';
-          wave.style.opacity      = 0.12 + (Math.random() * 0.15);
-          wave.style.zIndex       = WAVE_COUNT - i;
+          wave.style.borderRadius = r1 + '% ' + (r1 + 3) + '% ' + (r1 - 2) + '% ' + (r1 + 2) + '%';
+          wave.style.opacity = 0.12 + (Math.random() * 0.15);
+          wave.style.zIndex = WAVE_COUNT - i;
 
           const amplitude = ((isMobile() ? 12 : 24) + (i * (isMobile() ? 4 : 8))) * waveScaleMultiplier;
-          const offsetY   = i * (isMobile() ? 10 : 20);
-          const driftX    = (isMobile() ? 40 : 100) + Math.random() * (isMobile() ? 20 : 50);
-          const rotA      = -4 - Math.random() * 3;
-          const rotB      = 4 + Math.random() * 3;
-          const undA      = -(offsetY + amplitude);
-          const undB      = -(offsetY - amplitude);
-          
-          const dur       = (12 + Math.random() * 8) / Math.sqrt(waveScaleMultiplier);
-          const delay     = -(Math.random() * dur);
+          const offsetY = i * (isMobile() ? 10 : 20);
+          const driftX = (isMobile() ? 40 : 100) + Math.random() * (isMobile() ? 20 : 50);
+          const rotA = -4 - Math.random() * 3;
+          const rotB = 4 + Math.random() * 3;
+          const undA = -(offsetY + amplitude);
+          const undB = -(offsetY - amplitude);
 
-          wave.style.setProperty('--wx',  driftX + 'px');
-          wave.style.setProperty('--wy',  undA    + 'px');
-          wave.style.setProperty('--wy2', undB    + 'px');
-          wave.style.setProperty('--wr',  rotA    + 'deg');
-          wave.style.setProperty('--wr2', rotB    + 'deg');
-          wave.style.setProperty('--dur', dur     + 's');
+          const dur = (12 + Math.random() * 8) / Math.sqrt(waveScaleMultiplier);
+          const delay = -(Math.random() * dur);
+
+          wave.style.setProperty('--wx', driftX + 'px');
+          wave.style.setProperty('--wy', undA + 'px');
+          wave.style.setProperty('--wy2', undB + 'px');
+          wave.style.setProperty('--wr', rotA + 'deg');
+          wave.style.setProperty('--wr2', rotB + 'deg');
+          wave.style.setProperty('--dur', dur + 's');
           wave.style.animationDelay = delay + 's, ' + (delay * 0.7) + 's';
 
           waveContainer.appendChild(wave);
@@ -3186,7 +3212,8 @@
     <!-- Dynamically populated -->
   </div>
   <div class="ber-popup-footer">
-    <a href="https://coconutcoastrealtors.org/all-upcoming-events/" class="ber-popup-cta" id="ber-popup-all-events">ALL EVENTS</a>
+    <a href="https://coconutcoastrealtors.org/all-upcoming-events/" class="ber-popup-cta" id="ber-popup-all-events">ALL
+      EVENTS</a>
   </div>
   <button class="ber-popup-x-close" id="ber-popup-x-close" aria-label="Dismiss">×</button>
 </div>
@@ -3340,9 +3367,9 @@
           const start = new Date(ev.StartDate);
           const dateStr = (typeof ev.StartDate === 'string' && ev.StartDate.length >= 10 && ev.StartDate.includes('-'))
             ? (function () {
-                const parts = ev.StartDate.slice(0, 10).split('-');
-                return parts.length === 3 ? `${parseInt(parts[1], 10)}/${parseInt(parts[2], 10)}` : `${start.getMonth() + 1}/${start.getDate()}`;
-              })()
+              const parts = ev.StartDate.slice(0, 10).split('-');
+              return parts.length === 3 ? `${parseInt(parts[1], 10)}/${parseInt(parts[2], 10)}` : `${start.getMonth() + 1}/${start.getDate()}`;
+            })()
             : `${start.getMonth() + 1}/${start.getDate()}`;
           const name = ev.Name || 'Event';
 
