@@ -1081,6 +1081,18 @@
     const REPORTS = [
       /* ===== 2026 ===== */
       {
+        year: 2026, month: "November",
+        fastStats: "https://coconutcoastrealtors.org/wp-content/uploads/2026/12/CCOR_Fast_Stats_November_2026.pdf",
+        frStats: null,
+        indicators: "https://coconutcoastrealtors.org/wp-content/uploads/2026/12/CCOR_Monthly_Indicators_November_2026.pdf",
+        thumb: "https://coconutcoastrealtors.org/wp-content/uploads/2026/12/Bonita-Springs-Estero-November-2026.png",
+        thumbs: [
+          "https://coconutcoastrealtors.org/wp-content/uploads/2026/12/Bonita-Springs-Estero-November-2026.png",
+          "https://coconutcoastrealtors.org/wp-content/uploads/2026/12/Fort-Myers-Area-November-2026.png",
+          "https://coconutcoastrealtors.org/wp-content/uploads/2026/12/Naples-Area-November-2026.png"
+        ]
+      },
+      {
         year: 2026, month: "October",
         fastStats: "https://coconutcoastrealtors.org/wp-content/uploads/2026/11/CCOR_Fast_Stats_October_2026.pdf",
         frStats: "https://coconutcoastrealtors.org/wp-content/uploads/2026/11/October-FR-Stats.pdf",
@@ -1793,6 +1805,52 @@
     // ---- Mock AI Chatbot Logic ----
     // Data mapping for specific month interactions
     const AI_DATA = {
+      "2026-november-q1": `Based on the November 2026 market data across Southwest Florida (Lee, Collier, and Hendry Counties / Bonita Springs-Estero, Naples, Fort Myers), buyer velocity remained strong with **median days on market at 46 days** and **active inventory down 8.5% YoY to 24,697 listings**. While monthly closed sales totaled 2,178 units (-6.5% YoY), **pending sales rose 1.9% to 2,647 contracts**, keeping year-to-date closings up **6.1% at 34,001 sales** and year-to-date sold dollar volume up **12.4% to $21.28 Billion**. Overall months supply tightened to **11.3 months**, with sellers receiving **94.7%** of list price.
+
+KEY METRICS OVERVIEW (ALL PROPERTIES):
+* Median Sale Price: $355,000.
+* Closed Sales: 2,178 units (Down 6.5% YoY | YTD Up 6.1%).
+* Pending Sales: 2,647 units (Up 1.9% YoY | YTD Up 6.6%).
+* New Listings: 5,275 units (Down 7.7% YoY).
+* Active Inventory: 24,697 units (Down 8.5% YoY).
+* Months Supply: 11.3 Months.
+* Median Days on Market: 46 days.
+
+CLOSED SALES (YoY):
+[BAR: November 2025|2,329|100%, November 2026|2,178|94%]
+
+PENDING SALES (YoY):
+[BAR: November 2025|2,597|98%, November 2026|2,647|100%]`,
+
+      "2026-november-q2": `PRICING & INVENTORY DYNAMICS:
+The overall regional median sales price stood at **$355,000**, led by Single-Family Homes rising **2.4% YoY to $425,000** and Condominiums at **$335,000** (-1.8% YoY). Overall active inventory contracted **8.5% to 24,697 units** compared to 26,983 last November, supported by a 7.7% decline in New Listings (5,275 vs. 5,712).
+
+INVENTORY & SALES FLOW (NOVEMBER 2026):
+[BAR: New Listings|5,275|100%, Closed Sales|2,178|41%]
+
+SINGLE-FAMILY vs. CONDO SUPPLY:
+[BAR: Single-Family|8.2 Mos|77%, Condominium|10.6 Mos|100%]
+
+Single-family inventory fell 8.7% to 10,175 available homes, tightening single-family supply to 8.2 months (-2.0% YoY) as days on market plunged 28.1% to 41 days. Condominium inventory contracted 15.6% to 6,241 units, bringing condo supply down 20.0% to 10.6 months.`,
+
+      "2026-november-q3": `Comparing November 2026 to November 2025 highlights resilient buyer demand, faster contract-to-close velocity, and shrinking supply across Southwest Florida. On a year-to-date basis, regional transactions reached 34,001 closed sales (+6.1%) and 34,859 pending contracts (+6.6%), representing **$21.28 Billion** in sold dollar volume (+12.4% YoY).
+
+YEAR-TO-DATE CLOSED SALES:
+[BAR: YTD 2025 Sales|32,032|94%, YTD 2026 Sales|34,001|100%]
+
+ACTIVE INVENTORY LEVEL (YoY):
+[BAR: November 2025 Active|26,983|100%, November 2026 Active|24,697|92%]
+
+Across local submarkets: Bonita Springs-Estero posted 194 closed sales (+4.9%) and 265 pending sales (+9.5%) with active inventory down 20.4% (Estero DOM plunged 54.1% to 34 days); Naples closed 509 sales (+4.5%) with median price up 18.0% to $655,000 and DOM down 29.2% to 46 days; and the Fort Myers Area (Fort Myers + Fort Myers Beach) recorded 362 closed sales, 428 pending sales (+0.9%), and 13.8% lower inventory.`,
+
+      "2026-november-fr": `The official November 2026 Florida Realtors monthly report for the Coconut Coast Organization of REALTORS® is pending mid-December release. In the meantime, Domus Analytics / SWFLAMLS Fast Stats show **Single-Family Homes** leading pricing strength at **$425,000 (+2.4% YoY)** across 1,235 closed sales and 1,456 pending sales (+0.9%), with days on market dropping **28.1% to 41 days** and supply tightening to **8.2 months**. **Condominiums** posted strong volume gains with closed sales rising **5.6% YoY to 589 units** and pending sales up **6.2% to 787 units**, while active condo inventory fell **15.6% to 6,241 units** (10.6 months supply, -20.0% YoY) at a **$335,000** median price.
+
+SFH vs. CONDO MEDIAN PRICES (NOVEMBER 2026):
+[BAR: SFH Price|$425K|100%, Condo Price|$335K|79%]
+
+MONTHS SUPPLY OF INVENTORY (NOVEMBER 2026):
+[BAR: SFH Supply|8.2 Mos|77%, Condo Supply|10.6 Mos|100%]`,
+
       "2026-october-q1": `Based on the October 2026 market data across Southwest Florida (Lee, Collier, and Hendry Counties / Bonita Springs-Estero, Naples, Fort Myers), buyer transaction times accelerated significantly with **median days on market dropping 24.1%** down to 55 days. While monthly closed sales eased modestly by 4.6% to 2,534 units, year-to-date closings maintained strong upward momentum at **31,784 sales (+7.0% YoY)**. Active residential inventory declined **9.1% to 23,475 units**, keeping overall months supply balanced at 11.6 months. In the official Florida Realtors CCOR report, local Single-Family closings surged **18.1% to 150 sales** with a median price of **$543,750 (+6.6%)**, and Townhouse/Condo months supply shrank **37.0% down to 5.1 months**.
 
 KEY METRICS OVERVIEW (ALL PROPERTIES):
