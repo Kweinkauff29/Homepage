@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Find Your Fit | Coconut Coast Organization of REALTORS®</title>
-  <meta name="description" content="Find your fit at CCOR. Explore 2027 committees, events, education, leadership and other ways to get involved in Southwest Florida real estate.">
+  <meta name="description" content="Find your fit at CCOR. Watch the 2027 Consent to Serve video, explore committees and MLS tools, and reserve a member truck, van, or media room.">
 </head>
 <body style="margin:0">
 
@@ -201,20 +201,68 @@
   .ccor-fyf .fyf-path p { margin-block: .7rem 1rem; color: var(--fyf-muted); }
   .ccor-fyf .fyf-path > a { margin-top: auto; }
   .ccor-fyf .fyf-path > .fyf-text-link + .fyf-text-link { margin-top: 0; }
-  .ccor-fyf .fyf-committee-details {
-    margin-top: 1.15rem;
-    padding: .65rem clamp(18px, 3vw, 34px);
-    border: 1px solid var(--fyf-line);
-    border-radius: 14px;
+  .ccor-fyf .fyf-video-panel {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: center;
+    gap: clamp(20px, 4vw, 48px);
+    padding: clamp(18px, 4vw, 44px);
+    border: 1px solid #decba8;
+    border-radius: 16px;
     background: #fcf8ef;
   }
-  .ccor-fyf .fyf-committee-details p { margin-bottom: .8rem; color: var(--fyf-muted); }
-  .ccor-fyf .fyf-committee-details ul {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: .25rem 1rem;
-    margin-bottom: .9rem;
+  .ccor-fyf .fyf-video-panel h3 { font-size: clamp(1.3rem, 2.5vw, 2rem); letter-spacing: -.04em; }
+  .ccor-fyf .fyf-video-panel p { margin-top: .8rem; color: var(--fyf-muted); }
+  .ccor-fyf .fyf-video { min-width: 0; overflow: hidden; border-radius: 10px; }
+  .ccor-fyf .fyf-video summary { position: relative; display: block; padding: 0; }
+  .ccor-fyf .fyf-video summary::after { display: none; }
+  .ccor-fyf .fyf-video summary img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .ccor-fyf .fyf-video summary:focus-visible { outline-offset: -5px; }
+  .ccor-fyf .fyf-video-play {
+    position: absolute;
+    inset: auto 0 0;
+    padding: .65rem .9rem;
+    background: var(--fyf-navy);
+    color: var(--fyf-white);
+    text-align: center;
   }
+  .ccor-fyf .fyf-video-hide { display: none; }
+  .ccor-fyf .fyf-video[open] summary { padding: .7rem 1rem; background: #f0e7d5; }
+  .ccor-fyf .fyf-video[open] :is(summary img, .fyf-video-play) { display: none; }
+  .ccor-fyf .fyf-video[open] .fyf-video-hide { display: inline; }
+  .ccor-fyf .fyf-video-frame { overflow: hidden; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--fyf-navy); }
+  .ccor-fyf .fyf-video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+  .ccor-fyf .fyf-guide-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.2rem; margin-top: 1.2rem; }
+  .ccor-fyf .fyf-guide-grid,
+  .ccor-fyf .fyf-tool-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .95rem; }
+  .ccor-fyf .fyf-guide-card,
+  .ccor-fyf .fyf-tool {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: clamp(16px, 2.2vw, 26px);
+    border: 1px solid var(--fyf-line);
+    border-radius: 12px;
+    background: var(--fyf-white);
+  }
+  .ccor-fyf :is(.fyf-guide-card, .fyf-tool, .fyf-vehicle) h3 {
+    font-size: clamp(1.15rem, 2vw, 1.5rem);
+    letter-spacing: -.035em;
+  }
+  .ccor-fyf :is(.fyf-guide-card, .fyf-tool, .fyf-vehicle) p { margin-block: .6rem; color: var(--fyf-muted); }
+  .ccor-fyf :is(.fyf-guide-card, .fyf-vehicle) .fyf-guide-meta { color: var(--fyf-blue); font-size: .79rem; font-weight: 750; }
+  .ccor-fyf :is(.fyf-guide-card, .fyf-tool) .fyf-text-link { margin-top: auto; }
+  .ccor-fyf .fyf-guide-disclosure { margin-top: .85rem; padding: .25rem 1rem; border: 1px solid var(--fyf-line); border-radius: 12px; background: var(--fyf-ice); }
+  .ccor-fyf .fyf-guide-disclosure > div { padding-bottom: .8rem; }
+  .ccor-fyf .fyf-group-title { margin-block: 2.2rem 1rem; font-size: clamp(1.5rem, 3vw, 2.25rem); letter-spacing: -.05em; }
+
+  .ccor-fyf .fyf-vehicle-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .ccor-fyf .fyf-vehicle { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--fyf-line); border-radius: 14px; }
+  .ccor-fyf .fyf-vehicle img { width: 100%; aspect-ratio: 2.3; object-fit: cover; }
+  .ccor-fyf .fyf-vehicle-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: clamp(18px, 2.6vw, 30px); }
+  .ccor-fyf .fyf-vehicle-copy .fyf-btn { margin-top: auto; }
+  .ccor-fyf .fyf-tool-head { display: flex; align-items: center; gap: .75rem; min-height: 56px; }
+  .ccor-fyf .fyf-tool-head img { width: 76px; height: 56px; flex: none; padding: 3px; object-fit: contain; }
 
   .ccor-fyf .fyf-calendar-layout { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(28px, 5vw, 70px); }
   .ccor-fyf .fyf-calendar { margin-block: 1.4rem 1.3rem; border-top: 1px solid var(--fyf-line); }
@@ -354,9 +402,13 @@
   .ccor-fyf .fyf-contact p { margin-top: .4rem; color: #deebfb; }
   .ccor-fyf .fyf-contact-wrap { padding-block: clamp(24px, 4vw, 52px); }
 
+  @media (min-width: 901px) {
+    .ccor-fyf #fyf-committees > .fyf-wrap > .fyf-guide-grid > :last-child { grid-column: 1 / -1; }
+  }
   @media (max-width: 900px) {
     .ccor-fyf .fyf-hero-photo { min-height: 340px; }
     .ccor-fyf .fyf-sponsors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .ccor-fyf .fyf-guide-grid, .ccor-fyf .fyf-tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 740px) {
     .ccor-fyf .fyf-wrap { width: min(100% - 32px, 540px); }
@@ -366,7 +418,9 @@
     .ccor-fyf .fyf-hero-copy { padding: clamp(20px, 6vw, 34px); }
     .ccor-fyf .fyf-hero h1 { font-size: clamp(2.6rem, 9vw, 4rem); }
     .ccor-fyf .fyf-paths, .ccor-fyf .fyf-more { grid-template-columns: 1fr; gap: 12px; }
-    .ccor-fyf .fyf-committee-details ul, .ccor-fyf .fyf-sponsors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ccor-fyf .fyf-sponsors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ccor-fyf .fyf-video-panel, .ccor-fyf .fyf-vehicle-grid,
+    .ccor-fyf .fyf-guide-grid, .ccor-fyf .fyf-tool-grid { grid-template-columns: 1fr; }
   }
 </style>
 
@@ -376,10 +430,10 @@
       <div class="fyf-hero-copy">
         <p class="fyf-kicker">Get involved with CCOR</p>
         <h1 id="fyf-title">Find your <span>fit.</span></h1>
-        <p class="fyf-intro">Meet fellow REALTORS® and Affiliates, build your skills, and give back across Southwest Florida.</p>
+        <p class="fyf-intro">Find a committee, put your MLS tools to work, and make the most of CCOR’s member benefits across Southwest Florida.</p>
         <div class="fyf-hero-actions">
-          <a class="fyf-btn fyf-btn--gold" href="https://bonitaspringsesterorealtorsfl.growthzoneapp.com/ap/Form/Fill/P7NVzFNp">2027 Consent to Serve</a>
-          <a class="fyf-btn fyf-btn--outline" href="#fyf-get-involved">Explore opportunities</a>
+          <a class="fyf-btn fyf-btn--gold" href="#fyf-serve">2027 Consent to Serve</a>
+          <a class="fyf-btn fyf-btn--outline" href="#fyf-benefits">Explore member benefits</a>
         </div>
         <p class="fyf-deadline">Sign up for a committee by <time datetime="2026-12-31">December 31, 2026</time>.</p>
       </div>
@@ -394,10 +448,13 @@
     </section>
 
     <nav class="fyf-jump" aria-label="On this page">
-      <a href="#fyf-get-involved">Get involved</a>
+      <a href="#fyf-serve">Consent to Serve</a>
+      <a href="#fyf-committees">Committees</a>
+      <a href="#fyf-benefits">Truck, van &amp; benefits</a>
+      <a href="#fyf-tools">MLS tools</a>
       <a href="#fyf-upcoming">Upcoming events</a>
-      <a href="#fyf-more">Member resources</a>
-      <a href="#fyf-affiliates">Sponsors &amp; Affiliates</a>
+      <a href="#fyf-more">Community</a>
+      <a href="#fyf-affiliates">Sponsors</a>
     </nav>
   </div>
 
@@ -409,37 +466,467 @@
       <div class="fyf-paths">
         <article class="fyf-path fyf-path--serve">
           <h3>Serve on a committee</h3>
-          <p>Help shape member programs, lend your expertise, or take a first step toward association leadership.</p>
-          <a class="fyf-text-link" href="https://bonitaspringsesterorealtorsfl.growthzoneapp.com/ap/Form/Fill/P7NVzFNp">Choose a committee <span aria-hidden="true">→</span></a>
+          <p>Help plan education and events, give feedback on the MLS, or take a first step into CCOR leadership. Start by finding a committee that matches what you do well.</p>
+          <a class="fyf-text-link" href="#fyf-committees">Find a committee that fits <span aria-hidden="true">→</span></a>
           <a class="fyf-text-link" href="https://coconutcoastrealtors.org/leadership-academy/">Explore Leadership Academy <span aria-hidden="true">→</span></a>
         </article>
         <article class="fyf-path">
           <h3>Meet members in person</h3>
-          <p>Catch up at a Membership Breakfast, meet someone new at CCOR After Hours, or join the Golf Challenge, Casino Night, Sips &amp; Tips, or the Sales Excellence Awards.</p>
+          <p>Meet peers at a Membership Breakfast or CCOR After Hours. Join the Golf Challenge, Casino Night, or Sales Excellence Awards to connect with members and Affiliate partners.</p>
           <a class="fyf-text-link" href="https://coconutcoastrealtors.org/upcoming-events/">Browse in-person events <span aria-hidden="true">→</span></a>
         </article>
         <article class="fyf-path fyf-path--learn">
           <h3>Build your skills</h3>
-          <p>Find CE and core courses, SRES®, GRI and CIPS programs, weekly virtual MLS training, BootCAMP™, Lunch &amp; Learns, and New Member Orientation.</p>
+          <p>Find continuing education, designations such as SRES®, GRI and CIPS, practical MLS training, and New Member Orientation. Class listings show the date, topic, and registration details.</p>
           <a class="fyf-text-link" href="https://coconutcoastrealtors.org/upcoming-education/">Find a class <span aria-hidden="true">→</span></a>
         </article>
       </div>
-      <details class="fyf-committee-details">
-        <summary>Explore committees and workgroups</summary>
-        <p>Plan on about one hour a month. The 2027 form also lets you indicate interest in Next Gen Leaders this spring or in teaching real estate courses.</p>
-        <ul>
-          <li>Education &amp; Events</li>
-          <li>Commercial Committee</li>
-          <li>Global Diversity</li>
-          <li>RPAC &amp; Government Affairs</li>
-          <li>MLS Committee</li>
-          <li>Young Professionals Network</li>
-          <li>Broker Media Committee (brokers only)</li>
-          <li>Professional Standards &amp; Grievance (training required)</li>
-          <li>Leadership Development (past presidents and Leadership Academy graduates)</li>
-        </ul>
-        <p>Other opportunities include REALTOR® Review, Advisory Council, and the CCOR Connector Ambassador Program.</p>
+    </div>
+  </section>
+
+  <section class="fyf-section fyf-section--ice" id="fyf-serve" aria-labelledby="fyf-serve-title">
+    <div class="fyf-wrap">
+      <div class="fyf-heading">
+        <p class="fyf-kicker">Committee service</p>
+        <h2 class="fyf-h2" id="fyf-serve-title">2027 Consent to Serve</h2>
+
+      </div>
+      <div class="fyf-video-panel">
+        <div>
+          <h3>Choose how you’d like to serve</h3>
+          <p>Watch CCOR’s introduction, then review the committees below and select the areas you’re interested in. You can also mark your interest in Next Gen Leaders or teaching a real estate class.</p>
+          <p><strong>Submit by <time datetime="2026-12-31">December 31, 2026</time>.</strong> Many committees meet monthly, and standards panels meet as cases arise.</p>
+          <div class="fyf-guide-actions">
+            <a class="fyf-btn" href="https://bonitaspringsesterorealtorsfl.growthzoneapp.com/ap/Form/Fill/P7NVzFNp">Complete the Consent to Serve form</a>
+            <a class="fyf-text-link" href="https://www.youtube.com/watch?v=wnz1fQYvF0A">Watch on YouTube <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <details class="fyf-video">
+          <summary>
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/consent-video.webp"
+              alt="" width="960" height="540" loading="lazy" decoding="async">
+            <span class="fyf-video-play">Open the Consent to Serve video</span>
+            <span class="fyf-video-hide">Hide the Consent to Serve video</span>
+          </summary>
+          <div class="fyf-video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/wnz1fQYvF0A"
+              title="CCOR 2027 Committee Consent to Serve video" width="560" height="315" loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="fyf-section" id="fyf-committees" aria-labelledby="fyf-committees-title">
+    <div class="fyf-wrap">
+      <div class="fyf-heading">
+        <p class="fyf-kicker">Volunteer with CCOR</p>
+        <h2 class="fyf-h2" id="fyf-committees-title">Find a committee that fits</h2>
+        <p class="fyf-lede">See how each group contributes and what service looks like before choosing your interests on the form.</p>
+      </div>
+      <div class="fyf-guide-grid">
+        <article class="fyf-guide-card">
+          <h3>Education &amp; Events</h3>
+          <p class="fyf-guide-meta">Monthly · Chair Mark True</p>
+          <p>Suggest CE and non-CE class topics, recommend speakers, and help plan member gatherings, fundraisers, and awards. This is a good fit if you like teaching, event planning, or bringing people together.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Commercial Committee</h3>
+          <p class="fyf-guide-meta">Monthly · Chair James Hunter</p>
+          <p>Support Southwest Florida commercial practitioners through education, market information, networking, and referrals. Both experienced commercial REALTORS® and members entering the specialty can contribute.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Global Diversity Workgroup</h3>
+          <p class="fyf-guide-meta">Monthly during Advisory Council · Chair Que Raphael</p>
+          <p>Help plan fair housing and inclusion programs, connect members with international business opportunities, and build relationships that support cross-border referrals.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Government Affairs &amp; RPAC</h3>
+          <p class="fyf-guide-meta">Monthly during Advisory Council · Chair Yuniel Garcia</p>
+          <p>Follow local policy and property ownership issues that affect members and consumers. Help explain REALTOR® advocacy and how members can participate through RPAC.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Grievance Committee</h3>
+          <p class="fyf-guide-meta">As needed · Training required · Chair Patrick McGuire</p>
+          <p>Review ethics complaints and arbitration requests to decide whether they should advance to a hearing. The committee screens cases before the hearing process.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Professional Standards</h3>
+          <p class="fyf-guide-meta">As needed · Training required</p>
+          <p>Serve on hearing panels for ethics and arbitration cases. Panelists apply the NAR Code of Ethics and association procedures, with careful attention to confidentiality and due process.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Broker Media Committee</h3>
+          <p class="fyf-guide-meta">Monthly on Zoom · Brokers only · Chair Peter West</p>
+          <p>Interpret local housing trends and turn the data into market updates for members and the public. Brokers help review the numbers, provide context, and shape releases.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>MLS Committee</h3>
+          <p class="fyf-guide-meta">Monthly on Zoom · Chair Lisa Khorey</p>
+          <p>Bring feedback from everyday Matrix use, evaluate integrations and external tools, and recommend changes that make the MLS easier to use for agents and brokers.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Young Professionals Network</h3>
+          <p class="fyf-guide-meta">Monthly during Advisory Council · Chair Jadyn Henderson</p>
+          <p>Help newer and emerging REALTORS® build their professional networks through education, service projects, and events with fellow members and Affiliates.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Leadership Development Committee</h3>
+          <p class="fyf-guide-meta">Meets 2–3 times a year · Chair Jeanne Drath</p>
+          <p>Past presidents and Leadership Academy graduates interview candidates for the Board and Next Gen Leaders, review award nominations, and help guide the selection process.</p>
+        </article>
+      </div>
+      <details class="fyf-guide-disclosure">
+        <summary>Leadership, mentoring and other ways to serve</summary>
+        <div class="fyf-guide-grid">
+        <article class="fyf-guide-card">
+          <h3>Next Gen Leaders</h3>
+          <p class="fyf-guide-meta">Register interest on the form</p>
+          <p>Build practical leadership, governance, and advocacy skills with a cohort. Spring admission requires a separate application and interview.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Advisory Council</h3>
+          <p class="fyf-guide-meta">Committee coordination · Chair Philip Maiorca</p>
+          <p>Committee and workgroup leaders share updates, raise issues that need association input, and coordinate work across CCOR.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>REALTOR® Review</h3>
+          <p class="fyf-guide-meta">Publication</p>
+          <p>Bring story ideas, contribute member spotlights, or help review and edit material for CCOR’s quarterly REALTOR® Review magazine.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Leadership Academy</h3>
+          <p class="fyf-guide-meta">Application and interview</p>
+          <p>Develop association and community leadership through a longer cohort program that includes governance, advocacy, and a group project.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>CCOR Connector Ambassador Program</h3>
+          <p class="fyf-guide-meta">Member engagement</p>
+          <p>Help new members find the right people, resources, and events. Ask CCOR about upcoming Connector opportunities and how to participate.</p>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Teach a real estate class</h3>
+          <p class="fyf-guide-meta">Register interest on the form</p>
+          <p>Use the instructor checkbox if you would like to propose a topic or share your experience. CCOR’s education team can follow up about topics and instructor requirements.</p>
+        </article>
+        </div>
       </details>
+      <div class="fyf-guide-actions">
+        <a class="fyf-btn" href="https://bonitaspringsesterorealtorsfl.growthzoneapp.com/ap/Form/Fill/P7NVzFNp">Select your committees</a>
+        <a class="fyf-text-link" href="https://coconutcoastrealtors.org/leadership-academy/">Explore Leadership Academy <span aria-hidden="true">→</span></a>
+        <a class="fyf-text-link" href="https://coconutcoastrealtors.growthzoneapp.com/MIC/Login">Find your committee in the Member Portal <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="fyf-section fyf-section--ice" id="fyf-benefits" aria-labelledby="fyf-benefits-title">
+    <div class="fyf-wrap">
+      <div class="fyf-heading">
+        <p class="fyf-kicker">Member benefits</p>
+        <h2 class="fyf-h2" id="fyf-benefits-title">Book a vehicle or use a CCOR workspace</h2>
+        <p class="fyf-lede">Reserve the CCOR truck or cargo van for same-day use in Lee, Collier, and Charlotte counties. Moving equipment is included.</p>
+      </div>
+      <div class="fyf-vehicle-grid">
+        <article class="fyf-vehicle">
+          <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/box-truck.webp" width="960" height="418" loading="lazy" decoding="async" alt="CCOR’s box truck parked outside">
+          <div class="fyf-vehicle-copy">
+            <h3>CCOR Box Truck</h3>
+            <p class="fyf-guide-meta">Ford E-350 · 14-foot cargo box</p>
+            <p>Use the larger vehicle for furniture moves, full staging projects, office relocations, or bulk donations. Check the booking page for current terms and vehicle dimensions.</p>
+            <a class="fyf-btn" href="https://www.ccreschool.com/truck-reservation/pages/calendar.html?vehicle=truck">Check truck availability</a>
+          </div>
+        </article>
+        <article class="fyf-vehicle">
+          <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/cargo-van.webp" width="960" height="418" loading="lazy" decoding="async" alt="CCOR’s high-roof cargo van parked outside">
+          <div class="fyf-vehicle-copy">
+            <h3>CCOR Cargo Van</h3>
+            <p class="fyf-guide-meta">High-roof Ram ProMaster 2500</p>
+            <p>Choose the van for smaller staging jobs, appliance pickups, event equipment, or moving boxes. The side door makes it easier to load smaller items.</p>
+            <a class="fyf-btn" href="https://www.ccreschool.com/truck-reservation/pages/calendar.html?vehicle=van">Check van availability</a>
+          </div>
+        </article>
+      </div>
+      <div class="fyf-guide-actions">
+        <a class="fyf-text-link" href="https://www.ccreschool.com/truck-reservation/pages/">Compare vehicles and see reservation details <span aria-hidden="true">→</span></a>
+      </div>
+
+      <h3 class="fyf-group-title">More CCOR member benefits</h3>
+      <div class="fyf-guide-grid">
+        <article class="fyf-guide-card">
+          <h3>Media room and recording equipment</h3>
+          <p>Reserve the CCOR media room for listing videos, headshots, interviews, or a podcast. The booking form lets you select the room alone or add recording equipment.</p>
+          <a class="fyf-text-link" href="https://coconutcoastrealtors.growthzoneapp.com/ap/Form/Fill/rOxknh2p">Book the media room <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Coworking and meeting space</h3>
+          <p>Use the association office as a place to work between appointments or meet with colleagues. Contact the CCOR team to confirm which spaces are available and how to arrange access.</p>
+          <a class="fyf-text-link" href="mailto:Support@coconutcoastrealtors.org?subject=CCOR%20meeting%20space">Ask about office space <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Member Portal and Communities</h3>
+          <p>Pay dues, update your profile, register for events, and open your committee’s Communities area for files, meeting dates, and group discussions.</p>
+          <a class="fyf-text-link" href="https://coconutcoastrealtors.growthzoneapp.com/MIC/Login">Sign in to the Member Portal <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Local market reports</h3>
+          <p>Use monthly reports, videos, and local housing trends to prepare for listing appointments and give clients current context about Southwest Florida.</p>
+          <a class="fyf-text-link" href="https://coconutcoastrealtors.org/market-reports/">Browse Southwest Florida reports <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Class sponsorships</h3>
+          <p>Affiliates can view upcoming in-person classes, check availability, and request or claim a class sponsorship through CCOR’s calendar.</p>
+          <a class="fyf-text-link" href="https://ccreschool.com/class-sponsorships">Browse class sponsorships <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>CCOR Learn</h3>
+          <p>Build confidence in Matrix and find self-paced learning for new members, including links to ethics and fair housing training.</p>
+          <a class="fyf-text-link" href="https://ccreschool.com/">Explore CCOR Learn <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>Affiliate Directory</h3>
+          <p>Find local business partners such as lenders, inspectors, and title companies. Search by service when you need help with a transaction or a referral.</p>
+          <a class="fyf-text-link" href="https://coconutcoastrealtors.org/affiliate-directory/">Find an Affiliate partner <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>REALTOR® Review and member news</h3>
+          <p>Catch up on association updates, local housing trends, member spotlights, and practical articles in CCOR’s quarterly magazine.</p>
+          <a class="fyf-text-link" href="https://coconutcoastrealtors.org/2022-realtor-review-page-q1/">Read REALTOR® Review <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-guide-card">
+          <h3>CCOR member support</h3>
+          <p>Use Coco on the CCOR website to find member resources, or open a support ticket if you need staff help with MLS access, membership, or the website.</p>
+          <a class="fyf-text-link" href="https://www.ccreschool.com/support/">Submit a CCOR support ticket <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="fyf-section" id="fyf-tools" aria-labelledby="fyf-tools-title">
+    <div class="fyf-wrap">
+      <div class="fyf-heading">
+        <p class="fyf-kicker">SWFLAMLS and member technology</p>
+        <h2 class="fyf-h2" id="fyf-tools-title">Put your MLS tools to work</h2>
+        <p class="fyf-lede">Start with the tools below or open the full Matrix dashboard. When a tool uses Matrix sign-in, select its name in External Links after logging in.</p>
+      </div>
+      <div class="fyf-tool-grid">
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/matrix.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Matrix</h3>
+          </div>
+          <p>Search listings, enter and manage your own listings, build saved searches, and set up client portals. Use the dashboard for tools that require Matrix sign-in.</p>
+          <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/mls-touch.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>MLS-Touch</h3>
+          </div>
+          <p>Open live MLS listings and contacts on your phone, share properties from the field, and sync your work back to Matrix.</p>
+          <a class="fyf-text-link" href="https://www.cotality.com/products/mls-touch">Get MLS-Touch for iOS or Android <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/onehomeowner.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>OneHomeowner™</h3>
+          </div>
+          <p>Stay in touch with clients after closing by sharing homeowner dashboards with market updates, property information, and home management resources.</p>
+          <a class="fyf-text-link" href="https://coconutcoastrealtors.org/onehomeowner-launches-june-11-a-new-client-engagement-benefit-for-mls-members/">See how to set up OneHomeowner <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/cubicasa.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>CubiCasa</h3>
+          </div>
+          <p>Scan a property with a smartphone to create a floor plan for listing marketing. Associate your account with CCOR to see the available member benefit and options.</p>
+          <a class="fyf-text-link" href="https://help.cubi.casa/en/articles/6661421-company-settings">See how to add your MLS in CubiCasa <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/forewarn.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>FOREWARN</h3>
+          </div>
+          <p>Review identity and property information before a first meeting or private showing. Use it as one part of your personal safety routine.</p>
+          <a class="fyf-text-link" href="https://app.forewarn.com/">Sign in to FOREWARN <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/realtor-plus.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Realtor.com+</h3>
+          </div>
+          <p>Invite clients into a shared property search so you can track favorites, exchange feedback, and collaborate using your branded agent experience.</p>
+          <a class="fyf-text-link" href="https://coconutcoastrealtors.org/realtor-com-launches-bonita-springs-estero-mls-among-the-first-markets/">Learn how to start with Realtor.com+ <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <details class="fyf-guide-disclosure">
+        <summary>Research, pricing and market data</summary>
+        <div class="fyf-tool-grid">
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/rpr.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>REALTORS® Property Resource</h3>
+          </div>
+          <p>Research property records and neighborhood data, prepare a comparative market analysis (CMA), and generate reports to share with clients.</p>
+          <a class="fyf-text-link" href="https://www.narrpr.com/">Open RPR <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/realist.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Realist Tax</h3>
+          </div>
+          <p>Research parcel boundaries, ownership, sales history, and public tax records alongside MLS listing data.</p>
+          <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for Realist Tax <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/cloud-cma.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Cloud CMA</h3>
+          </div>
+          <p>Turn comparable sales into polished buyer and seller presentations. Open Cloud CMA from the Matrix dashboard for the MLS-linked workflow.</p>
+          <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for Cloud CMA <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/infosparks.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>InfoSparks / MarketStats</h3>
+          </div>
+          <p>Compare median prices, inventory, and days on market by geography or property type. Use the MarketStats link in Matrix.</p>
+          <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for MarketStats <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/domus.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Domus Analytics</h3>
+          </div>
+          <p>Explore interactive local housing dashboards and use the visualizations to walk clients through trends in the market.</p>
+          <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for Domus market stats <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/mls-advantage.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>MLS Advantage</h3>
+          </div>
+          <p>Extend a property search statewide through listings shared by participating Florida MLSs.</p>
+          <a class="fyf-text-link" href="https://www.floridarealtors.org/tools-research/mls-advantage">Open the MLS Advantage guide <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/builders-update.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Builder’s Update</h3>
+          </div>
+          <p>Find new construction communities, available inventory, and builder information when comparing options for a buyer.</p>
+          <a class="fyf-text-link" href="https://www.buildersupdate.com/">Browse Builder’s Update <span aria-hidden="true">→</span></a>
+        </article>
+        </div>
+      </details>
+      <details class="fyf-guide-disclosure">
+        <summary>Showings, access and transaction tools</summary>
+        <div class="fyf-tool-grid">
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/brokerbay.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>BrokerBay</h3>
+          </div>
+          <p>Schedule appointments, manage showing instructions, and gather feedback. Launch BrokerBay from the listing in Matrix to see your account’s showing options.</p>
+          <a class="fyf-text-link" href="https://www.brokerbay.com/">Explore BrokerBay <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/showingtime.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>ShowingTime</h3>
+          </div>
+          <p>Manage requests, appointment confirmations, and post-showing feedback. The Matrix dashboard links to CCOR’s showing tools.</p>
+          <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for ShowingTime <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/supra.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Supra</h3>
+          </div>
+          <p>Manage electronic access for showings and get help setting up keys and lockboxes. Use the SupraOne shortcut in Matrix or consult the CCOR MLS guide for eKEY activation and lockbox setup.</p>
+          <a class="fyf-text-link" href="https://coconutcoastrealtors.org/mls-membership-information/#supra">See CCOR’s Supra setup guide <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/forms.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Form Simplicity</h3>
+          </div>
+          <p>Prepare Florida real estate forms, organize transaction documents, and see which signing options your membership includes.</p>
+          <a class="fyf-text-link" href="https://www.floridarealtors.org/tools-research/form-simplicity">See Florida Realtors’ Form Simplicity guide <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/offer-manager.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Offer Manager</h3>
+          </div>
+          <p>Keep offers organized and track activity on a listing. Look for the Offer Manager shortcut in the Matrix dashboard.</p>
+          <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for Offer Manager <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/rentspree.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>RentSpree</h3>
+          </div>
+          <p>Share a rental application link and manage applicants and screening through the RentSpree workflow.</p>
+          <a class="fyf-text-link" href="https://www.rentspree.com/">Explore rental applications and screening <span aria-hidden="true">→</span></a>
+        </article>
+        </div>
+      </details>
+      <details class="fyf-guide-disclosure">
+        <summary>Marketing and listing performance</summary>
+        <div class="fyf-tool-grid">
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/agent3000.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>Agent 3000</h3>
+          </div>
+          <p>Create property websites, flyers, QR codes, and social graphics to promote listings and open houses.</p>
+          <a class="fyf-text-link" href="https://agent3000.com/">Open Agent 3000 <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/listtrac.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>ListTrac</h3>
+          </div>
+          <p>Track how consumers find and engage with your listings across participating MLS, IDX, and portal destinations.</p>
+          <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for ListTrac <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="fyf-tool">
+          <div class="fyf-tool-head">
+            <img src="https://cdn.jsdelivr.net/gh/Kweinkauff29/Homepage@main/2026/assets/find-your-fit/tools/trustedonly.webp" alt="" width="76" height="56" loading="lazy" decoding="async">
+            <h3>TrustedOnly</h3>
+          </div>
+          <p>Find service professionals who can help clients with their property and transaction needs.</p>
+          <a class="fyf-text-link" href="https://trustedonly.com/">Browse TrustedOnly <span aria-hidden="true">→</span></a>
+        </article>
+        </div>
+      </details>
+      <details class="fyf-guide-disclosure">
+        <summary>More Matrix dashboard shortcuts</summary>
+        <div class="fyf-guide-grid">
+          <article class="fyf-guide-card">
+            <h3>TransactionDesk</h3>
+            <p>Open the transaction file and forms workflow available from External Links in Matrix.</p>
+            <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for TransactionDesk <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="fyf-guide-card">
+            <h3>RatePlug</h3>
+            <p>See how participating lenders can provide financing information alongside MLS listings.</p>
+            <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for RatePlug <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="fyf-guide-card">
+            <h3>Matrix Learning Lab</h3>
+            <p>Use the Learning Lab widget on the Matrix dashboard for quick videos on search, listings, and client workflows.</p>
+            <a class="fyf-text-link" href="https://matrix.swflamls.com/matrix/login.aspx">Sign in to Matrix for the Learning Lab <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </details>
+      <div class="fyf-guide-actions">
+        <a class="fyf-btn" href="https://matrix.swflamls.com/matrix/login.aspx">Open the Matrix dashboard</a>
+        <a class="fyf-text-link" href="https://coconutcoastrealtors.org/mls-membership-information/">Read the CCOR MLS and setup guide <span aria-hidden="true">→</span></a>
+        <a class="fyf-text-link" href="https://www.floridarealtors.org/tools-research/tech-helpline">Get Florida Realtors Tech Helpline support <span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </section>
 
@@ -487,20 +974,21 @@
   <section class="fyf-section" id="fyf-more" aria-labelledby="fyf-more-title">
     <div class="fyf-wrap">
       <div class="fyf-heading">
+        <p class="fyf-kicker">Community and industry</p>
         <h2 class="fyf-h2" id="fyf-more-title">More ways to connect</h2>
       </div>
       <div class="fyf-more">
         <details>
-          <summary>Give back locally</summary>
+          <summary>Give back locally through CCOR</summary>
           <div class="fyf-detail-copy">
-            <p>Support the B.E.R. Home Foundation, join a blood drive or beach cleanup, or get involved with 4KIDS and the Bonita Estero Rail Trail.</p>
+            <p>Support the Home Foundation’s work with members and their families, or volunteer at a local blood drive, beach cleanup, or 4KIDS event. Check the calendar for current opportunities.</p>
             <a class="fyf-text-link" href="https://coconutcoastrealtors.org/home-foundation/">Explore the Home Foundation <span aria-hidden="true">→</span></a>
           </div>
         </details>
         <details>
           <summary>Build global connections</summary>
           <div class="fyf-detail-copy">
-            <p>Meet international partners through the Global Diversity Workgroup, hosted delegations, or trade missions. The CIPS designation can help you serve international buyers and sellers.</p>
+            <p>Explore trade missions, international partner relationships, and education for serving cross-border buyers and sellers. The Global Network is a starting point for members who want to get involved.</p>
             <div class="fyf-detail-links">
               <a class="fyf-text-link" href="https://coconutcoastrealtors.org/b-e-a-r-global-network/">Explore the Global Network <span aria-hidden="true">→</span></a>
               <a class="fyf-text-link" href="https://coconutcoastrealtors.org/building-a-bridge-to-brazil-why-southwest-floridas-moment-is-now/">Read Building a Bridge to Brazil <span aria-hidden="true">→</span></a>
@@ -510,15 +998,8 @@
         <details>
           <summary>Get CCOR news and updates</summary>
           <div class="fyf-detail-copy">
-            <p>Follow the Friday Blast, REALTOR® Review, monthly market reports, Tech Tip Tuesday, What to Know Wednesday, and Protect Our Homes fraud alerts.</p>
+            <p>Find association news in the Friday Blast and REALTOR® Review. The video library collects Tech Tip Tuesday and What to Know Wednesday tutorials, including how to get started with member tools.</p>
             <a class="fyf-text-link" href="https://coconutcoastrealtors.org/ber-shorts-library/">Watch the video library <span aria-hidden="true">→</span></a>
-          </div>
-        </details>
-        <details>
-          <summary>Use your member tech tools</summary>
-          <div class="fyf-detail-copy">
-            <p>Explore Realtor.com+, OneHomeowner in Matrix, Coco member support, RPR, CubiCasa, FOREWARN, Supra, and digital signatures.</p>
-            <a class="fyf-text-link" href="https://coconutcoastrealtors.org/important-links-and-contacts/">See member tools and contacts <span aria-hidden="true">→</span></a>
           </div>
         </details>
         <details>
@@ -581,6 +1062,7 @@
       <div class="fyf-affiliate-actions">
         <a class="fyf-btn" href="https://coconutcoastrealtors.org/affiliate-directory/">Browse the Affiliate Directory</a>
         <a class="fyf-btn fyf-btn--outline" href="https://coconutcoastrealtors.org/2026-year-sponsorship-opportunities/">View 2027 sponsorship packages</a>
+        <a class="fyf-btn fyf-btn--outline" href="https://ccreschool.com/class-sponsorships">Sponsor an in-person class</a>
       </div>
       <div class="fyf-flyer-hub">
         <h3>Affiliate flyers</h3>
@@ -595,7 +1077,7 @@
     <section class="fyf-contact" aria-labelledby="fyf-contact-title">
       <div>
         <h2 id="fyf-contact-title">Need help finding your fit?</h2>
-        <p>Tell the CCOR team what interests you.</p>
+        <p>Ask CCOR about committees, class registrations, member benefits, or which staff member can help.</p>
       </div>
       <a class="fyf-btn fyf-btn--gold" href="mailto:support@coconutcoastrealtors.org?subject=Find%20Your%20Fit">Email CCOR</a>
     </section>
